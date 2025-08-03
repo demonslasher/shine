@@ -1,0 +1,145 @@
+
+@import url(https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css);
+
+nav a{
+    justify-content: space-around;
+    color: white;
+    font-size: 1.8rem;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.5s ease;
+    border-bottom: 3px solid transparent;
+}
+nav a:hover{
+    color: orange;
+    border-bottom: 3px solid orange;
+}
+button{
+    color: orange;
+    background: white;
+    font-size: 1.8rem;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: sans-serif;
+}
+html{
+    font-size: 65%;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    background: #000;
+    color: #fff;
+}
+.logo{
+    font-size: 3rem;
+    color: white;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.8s ease;
+}
+.logo:hover{
+    transform: scale(1.1);
+    color: orange;
+}
+section{
+    min-height: 100vh;
+    padding: 5rem 9% 5rem 9%;
+}
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+    background-color: #000;
+}
+.home.home-contenth1{
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+span{
+    color: orange;
+}
+.home.home-contenth3{
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+.home-img{
+    border-radius: 50%;
+}
+.home-img img{
+    position: relative;
+    width: 32vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px solid orange;
+    cursor: pointer;
+    transition: 0.4s linear;
+}
+.home-imgimg:hover{
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+.social-icons a{
+    display: inline-flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    background-color: transparent;
+    border: 0.2rem solid orange;
+    font-size: 2rem;
+    border-radius: 50%;
+    margin: 3rem 1.5rem 3rem 0;
+    transition: 0.5s ease;
+}
+.social-icons a:hover{
+    color: #000;
+    transform: scale(1.3)translateY(-5px);
+    background-color: orange;
+    box-shadow: 0 0 25px orange;
+}
+.typing-text{
+    font-size: 34px;
+    font-weight: 600;
+    min-width: 280px;
+}
+.typing-text span{
+    position: relative;
+}
+.typing-text span::before{
+    content: "Software Developer";
+    color: orange;
+    animation: words 20s infinite;
+}
+.typing-text span::after{
+    content: "";
+    background-color: #000;
+    position: absolute;
+    width: calc(100% + 8px);
+    height: 100%;
+    border-left: 3px solid black;
+    right: -8;
+    animation: cursor 0.5s infinite;
+}
+@keyframes words{
+    0%,40%{
+          content:"Web Developer"
+    }
+    41%,70%{
+        content: "Software Developer";
+    }
+    71%,100%{
+        content: "Web Design";
+    }
+     
+}
